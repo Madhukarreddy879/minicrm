@@ -1,0 +1,44 @@
+# Elixir / Phoenix
+/_build/
+/cover/
+/deps/
+/doc/
+/.fetch
+erl_crash.dump
+*.ez
+/tmp/
+leadflow-*.tar
+/priv/static/assets/
+/priv/static/cache_manifest.json
+npm-debug.log
+/assets/node_modules/
+*.beam
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Docker / Compose
+/data/
+/db/
+
+# Android (project-level overrides)
+android/.idea/
+android/local.properties
+android/.gradle/
+android/build/
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/

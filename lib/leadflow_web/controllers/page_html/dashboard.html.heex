@@ -1,0 +1,53 @@
+<Layouts.app flash={@flash} current_scope={%{user: @current_user}}>
+  <div class="space-y-8">
+    <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+      <div>
+        <p class="text-sm font-bold uppercase tracking-[0.18em] text-emerald-600">
+          Command center
+        </p>
+        <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-950">LeadFlow dashboard</h1>
+        <p class="mt-2 max-w-2xl text-sm text-slate-500">
+          Phase 1 tenancy, authentication, users, teams, telecaller availability, and Android API access are ready for the next CRM modules.
+        </p>
+      </div>
+      <div class="flex gap-3">
+        <.link
+          navigate={~p"/users"}
+          class="rounded-xl bg-slate-950 px-4 py-2.5 text-sm font-bold text-white transition hover:-translate-y-0.5 hover:bg-emerald-600"
+        >
+          Manage users
+        </.link>
+        <.link
+          navigate={~p"/teams"}
+          class="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 transition hover:border-emerald-300 hover:text-emerald-700"
+        >
+          Manage teams
+        </.link>
+      </div>
+    </div>
+
+    <div class="grid gap-5 md:grid-cols-3">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+        <p class="text-sm font-semibold text-slate-500">Tenant isolation</p>
+        <p class="mt-3 text-3xl font-black text-slate-950">Scoped</p>
+        <p class="mt-2 text-sm text-slate-500">
+          All phase-1 user and team queries require organization context.
+        </p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+        <p class="text-sm font-semibold text-slate-500">Android auth</p>
+        <p class="mt-3 text-3xl font-black text-slate-950">Bearer</p>
+        <p class="mt-2 text-sm text-slate-500">
+          API sessions issue hashed tokens and expose /me availability updates.
+        </p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+        <p class="text-sm font-semibold text-slate-500">Audit trail</p>
+        <p class="mt-3 text-3xl font-black text-slate-950">Active</p>
+        <p class="mt-2 text-sm text-slate-500">
+          User and team mutations write tenant-scoped audit events.
+        </p>
+      </div>
+    </div>
+  </div>
+</Layouts.app>
